@@ -1,0 +1,2701 @@
+{
+    "type": "FeatureCollection",
+    "name": "Map Markers 4326",
+    "crs": {
+        "type": "name",
+        "properties": {
+            "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+        }
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Main Gate Parking Lot"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.20366444039364,
+                    12.752160780194272
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Main Gate"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.20345457386397,
+                    12.751725269264002
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN iFound - Incubation Foundation"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.20249008087649,
+                    12.75245692719892
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Justice Pratap Auditoruim"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.20029285341242,
+                    12.752827953174062
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Guest House"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.20085050549973,
+                    12.753353093214214
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Staff Quarters"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.20131201067544,
+                    12.754565912476858
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN New Staff Quarters"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.20029285341242,
+                    12.754009516732438
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN School of Management"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19906537784091,
+                    12.752902973246494
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SNU School of Law"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19786995123994,
+                    12.753140536662526
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Vama Sundari Park"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19842760332726,
+                    12.752459104161247
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Clock Tower"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19669695891834,
+                    12.752740429728128
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Ladies Hostel"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19549512252327,
+                    12.753340589892584
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Main Cafeteria"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19465543949524,
+                    12.753228059970132
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "New Sport Complex"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.1942099588048,
+                    12.753303079923993
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Old Sport Complex"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19397279642284,
+                    12.752709171347245
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SNU Tennis Court"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19338956032405,
+                    12.75288879686126
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SNU Basketball Court"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19326184766375,
+                    12.752526787879596
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SNU Volleyball Court"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19301839540506,
+                    12.752476184432316
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Shiv Nadar University"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19246763455753,
+                    12.752374977507415
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Football Field"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19170335410608,
+                    12.752359407207686
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Cricket Ground"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.18912116375574,
+                    12.751538072539391
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "PG Ground"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19843620591602,
+                    12.751709346339396
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Basketball Court"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19981310803485,
+                    12.751320087535449
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Gents Hostel 1"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19931423045557,
+                    12.751499146659595
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Gents Hostel 2"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19855194551444,
+                    12.751347335671205
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "PG Mess"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.1985738961279,
+                    12.750969754100204
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Gents Hostel 3"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19958655665866,
+                    12.750634531031366
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Gents Hostel 4"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19922389758646,
+                    12.750426793063275
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Gents Hostel 6"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19982545112686,
+                    12.75028081492968
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "UG Mess"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.20010751929412,
+                    12.749884989182398
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Gents Hostel 5"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.1992498018059,
+                    12.750036582094893
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Gents Hostel 7"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19943400958861,
+                    12.749556537560661
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Gents Hostel 8"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19914906317473,
+                    12.748894018463181
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Gents Hostel 9"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19863241790918,
+                    12.749542501157077
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Premuim UG Mess"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19951316137023,
+                    12.74887717473472
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "HCL Healthcare"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19818158034562,
+                    12.749160173194118
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "BME, Chemical, COE Block"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.1976388560326,
+                    12.749320079067042
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "EEE, Civil Dept. Block"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.1964064195718,
+                    12.749333864051357
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Mini Auditorium"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19365559486677,
+                    12.750706899957548
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN First Year Labs"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19366820740917,
+                    12.750493673659337
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Incubation Centre"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19421054673221,
+                    12.750538779237397
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Open Air Theatre (OAT)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19792704255832,
+                    12.751178457479371
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "First Year Annexure Block",
+                "floors": {
+                    "gf": {
+                        "type": "FeatureCollection",
+                        "name": "Ground Floor",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+                            }
+                        },
+                        "features": [
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Ground Floor"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    77.79470153626532,
+                                                    -89.32216368109384
+                                                ],
+                                                [
+                                                    1734.7112016648628,
+                                                    -88.68488810412065
+                                                ],
+                                                [
+                                                    1733.861500895566,
+                                                    -838.7582422007978
+                                                ],
+                                                [
+                                                    76.9450007669686,
+                                                    -839.6079429700944
+                                                ],
+                                                [
+                                                    77.79470153626532,
+                                                    -89.32216368109384
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Stairs 2"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    88.65926396858502,
+                                                    -89.16646669534809
+                                                ],
+                                                [
+                                                    207.97464863507943,
+                                                    -88.923955750904
+                                                ],
+                                                [
+                                                    207.97464863507943,
+                                                    -119.72284569530397
+                                                ],
+                                                [
+                                                    88.65926396858502,
+                                                    -119.96535663974808
+                                                ],
+                                                [
+                                                    88.65926396858502,
+                                                    -89.16646669534809
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Stairs 1"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    578.2722081684354,
+                                                    -838.5585751920077
+                                                ],
+                                                [
+                                                    578.5984044046651,
+                                                    -806.9175402777244
+                                                ],
+                                                [
+                                                    697.3338343922852,
+                                                    -807.2437365139541
+                                                ],
+                                                [
+                                                    697.0076381560555,
+                                                    -838.232378955778
+                                                ],
+                                                [
+                                                    578.2722081684354,
+                                                    -838.5585751920077
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Entrance"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    819.0050305059724,
+                                                    -806.9175402777244
+                                                ],
+                                                [
+                                                    984.7127185106729,
+                                                    -806.9175402777244
+                                                ],
+                                                [
+                                                    984.7127185106729,
+                                                    -838.5585751920077
+                                                ],
+                                                [
+                                                    819.0050305059724,
+                                                    -838.5585751920077
+                                                ],
+                                                [
+                                                    819.0050305059724,
+                                                    -806.9175402777244
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Lift"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1064.9569926231857,
+                                                    -657.3565659663952
+                                                ],
+                                                [
+                                                    1096.2718313012392,
+                                                    -657.6827622026249
+                                                ],
+                                                [
+                                                    1095.6194388287797,
+                                                    -776.7443884264748
+                                                ],
+                                                [
+                                                    1065.2831888594153,
+                                                    -776.418192190245
+                                                ],
+                                                [
+                                                    1064.9569926231857,
+                                                    -657.3565659663952
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Stairs 3"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1601.549801221083,
+                                                    -89.69356586761545
+                                                ],
+                                                [
+                                                    1719.9590349724735,
+                                                    -90.3459583400749
+                                                ],
+                                                [
+                                                    1720.2852312087032,
+                                                    -120.02981583697992
+                                                ],
+                                                [
+                                                    1601.549801221083,
+                                                    -120.02981583697992
+                                                ],
+                                                [
+                                                    1601.549801221083,
+                                                    -89.69356586761545
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 005"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1322.3258230084386,
+                                                    -89.69356586761545
+                                                ],
+                                                [
+                                                    1527.1770593607062,
+                                                    -89.36736963138573
+                                                ],
+                                                [
+                                                    1527.503255596936,
+                                                    -120.02981583697992
+                                                ],
+                                                [
+                                                    1322.3258230084386,
+                                                    -120.35601207320966
+                                                ],
+                                                [
+                                                    1322.3258230084386,
+                                                    -89.69356586761545
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 004"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1064.304600150726,
+                                                    -264.6978466048632
+                                                ],
+                                                [
+                                                    1269.1558365029937,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    1269.4820327392233,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    1064.304600150726,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    1064.304600150726,
+                                                    -264.6978466048632
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 003"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    779.8614821584057,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    984.7127185106732,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    984.7127185106732,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    779.535285922176,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    779.8614821584057,
+                                                    -264.3716503686334
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 002"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    506.83523243412543,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    711.6864687863931,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    712.0126650226227,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    506.83523243412543,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    506.83523243412543,
+                                                    -264.3716503686334
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 001"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    263.8190364429799,
+                                                    -89.28582057232829
+                                                ],
+                                                [
+                                                    468.9964690314772,
+                                                    -89.28582057232829
+                                                ],
+                                                [
+                                                    469.32266526770695,
+                                                    -119.94826677792248
+                                                ],
+                                                [
+                                                    263.8190364429799,
+                                                    -119.94826677792248
+                                                ],
+                                                [
+                                                    263.8190364429799,
+                                                    -89.28582057232829
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": null
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    494.18344758734906,
+                                                    -89.37577346507743
+                                                ],
+                                                [
+                                                    1292.8398398873485,
+                                                    -88.95422370267492
+                                                ],
+                                                [
+                                                    1292.5777275170499,
+                                                    -264.04528706217616
+                                                ],
+                                                [
+                                                    493.6592228467519,
+                                                    -263.78317469187755
+                                                ],
+                                                [
+                                                    494.18344758734906,
+                                                    -89.37577346507743
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": null
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1096.8629741839345,
+                                                    -549.2842638258866
+                                                ],
+                                                [
+                                                    1733.0491799626816,
+                                                    -548.9025521024193
+                                                ],
+                                                [
+                                                    1733.5581289273046,
+                                                    -838.6217502140607
+                                                ],
+                                                [
+                                                    1096.8629741839345,
+                                                    -838.1128012494378
+                                                ],
+                                                [
+                                                    1096.8629741839345,
+                                                    -549.2842638258866
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": null
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    77.45581860485403,
+                                                    -839.7231705625171
+                                                ],
+                                                [
+                                                    77.45581860485301,
+                                                    -555.044708976639
+                                                ],
+                                                [
+                                                    497.0879848576214,
+                                                    -551.6876516466168
+                                                ],
+                                                [
+                                                    497.0879848576224,
+                                                    -839.7231705625171
+                                                ],
+                                                [
+                                                    77.45581860485403,
+                                                    -839.7231705625171
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            }
+                        ]
+                    },
+                    "f1": {
+                        "type": "FeatureCollection",
+                        "name": "1F",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+                            }
+                        },
+                        "features": [
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "1st Floor"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    77.79470153626532,
+                                                    -89.32216368109384
+                                                ],
+                                                [
+                                                    1734.7112016648628,
+                                                    -88.68488810412065
+                                                ],
+                                                [
+                                                    1733.861500895566,
+                                                    -838.7582422007978
+                                                ],
+                                                [
+                                                    76.9450007669686,
+                                                    -839.6079429700944
+                                                ],
+                                                [
+                                                    77.79470153626532,
+                                                    -89.32216368109384
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Stairs 2"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    88.65926396858502,
+                                                    -89.16646669534809
+                                                ],
+                                                [
+                                                    207.97464863507943,
+                                                    -88.923955750904
+                                                ],
+                                                [
+                                                    207.97464863507943,
+                                                    -119.72284569530397
+                                                ],
+                                                [
+                                                    88.65926396858502,
+                                                    -119.96535663974808
+                                                ],
+                                                [
+                                                    88.65926396858502,
+                                                    -89.16646669534809
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Stairs 1"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    578.2722081684354,
+                                                    -838.5585751920077
+                                                ],
+                                                [
+                                                    578.5984044046651,
+                                                    -806.9175402777244
+                                                ],
+                                                [
+                                                    697.3338343922852,
+                                                    -807.2437365139541
+                                                ],
+                                                [
+                                                    697.0076381560555,
+                                                    -838.232378955778
+                                                ],
+                                                [
+                                                    578.2722081684354,
+                                                    -838.5585751920077
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Lift"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1064.9569926231857,
+                                                    -657.3565659663952
+                                                ],
+                                                [
+                                                    1096.2718313012392,
+                                                    -657.6827622026249
+                                                ],
+                                                [
+                                                    1095.6194388287797,
+                                                    -776.7443884264748
+                                                ],
+                                                [
+                                                    1065.2831888594153,
+                                                    -776.418192190245
+                                                ],
+                                                [
+                                                    1064.9569926231857,
+                                                    -657.3565659663952
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Stairs 3"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1601.549801221083,
+                                                    -89.69356586761545
+                                                ],
+                                                [
+                                                    1719.9590349724735,
+                                                    -90.3459583400749
+                                                ],
+                                                [
+                                                    1720.2852312087032,
+                                                    -120.02981583697992
+                                                ],
+                                                [
+                                                    1601.549801221083,
+                                                    -120.02981583697992
+                                                ],
+                                                [
+                                                    1601.549801221083,
+                                                    -89.69356586761545
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 105"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1322.3258230084386,
+                                                    -89.69356586761545
+                                                ],
+                                                [
+                                                    1527.1770593607062,
+                                                    -89.36736963138573
+                                                ],
+                                                [
+                                                    1527.503255596936,
+                                                    -120.02981583697992
+                                                ],
+                                                [
+                                                    1322.3258230084386,
+                                                    -120.35601207320966
+                                                ],
+                                                [
+                                                    1322.3258230084386,
+                                                    -89.69356586761545
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 104"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1064.304600150726,
+                                                    -264.6978466048632
+                                                ],
+                                                [
+                                                    1269.1558365029937,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    1269.4820327392233,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    1064.304600150726,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    1064.304600150726,
+                                                    -264.6978466048632
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 103"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    779.8614821584057,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    984.7127185106732,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    984.7127185106732,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    779.535285922176,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    779.8614821584057,
+                                                    -264.3716503686334
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 102"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    506.83523243412543,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    711.6864687863931,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    712.0126650226227,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    506.83523243412543,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    506.83523243412543,
+                                                    -264.3716503686334
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 101"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    263.8190364429799,
+                                                    -89.28582057232829
+                                                ],
+                                                [
+                                                    468.9964690314772,
+                                                    -89.28582057232829
+                                                ],
+                                                [
+                                                    469.32266526770695,
+                                                    -119.94826677792248
+                                                ],
+                                                [
+                                                    263.8190364429799,
+                                                    -119.94826677792248
+                                                ],
+                                                [
+                                                    263.8190364429799,
+                                                    -89.28582057232829
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": null
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    494.18344758734906,
+                                                    -89.37577346507743
+                                                ],
+                                                [
+                                                    1292.8398398873485,
+                                                    -88.95422370267492
+                                                ],
+                                                [
+                                                    1292.5777275170499,
+                                                    -264.04528706217616
+                                                ],
+                                                [
+                                                    493.6592228467519,
+                                                    -263.78317469187755
+                                                ],
+                                                [
+                                                    494.18344758734906,
+                                                    -89.37577346507743
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": null
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1096.8629741839345,
+                                                    -549.2842638258866
+                                                ],
+                                                [
+                                                    1733.0491799626816,
+                                                    -548.9025521024193
+                                                ],
+                                                [
+                                                    1733.5581289273046,
+                                                    -838.6217502140607
+                                                ],
+                                                [
+                                                    1096.8629741839345,
+                                                    -838.1128012494378
+                                                ],
+                                                [
+                                                    1096.8629741839345,
+                                                    -549.2842638258866
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": null
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    77.45581860485403,
+                                                    -839.7231705625171
+                                                ],
+                                                [
+                                                    77.45581860485301,
+                                                    -555.044708976639
+                                                ],
+                                                [
+                                                    497.0879848576214,
+                                                    -551.6876516466168
+                                                ],
+                                                [
+                                                    497.0879848576224,
+                                                    -839.7231705625171
+                                                ],
+                                                [
+                                                    77.45581860485403,
+                                                    -839.7231705625171
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            }
+                        ]
+                    },
+                    "f2": {
+                        "type": "FeatureCollection",
+                        "name": "2F",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+                            }
+                        },
+                        "features": [
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "2nd Floor"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    77.79470153626532,
+                                                    -89.32216368109384
+                                                ],
+                                                [
+                                                    1734.7112016648628,
+                                                    -88.68488810412065
+                                                ],
+                                                [
+                                                    1733.861500895566,
+                                                    -838.7582422007978
+                                                ],
+                                                [
+                                                    76.9450007669686,
+                                                    -839.6079429700944
+                                                ],
+                                                [
+                                                    77.79470153626532,
+                                                    -89.32216368109384
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Stairs 2"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    88.65926396858502,
+                                                    -89.16646669534809
+                                                ],
+                                                [
+                                                    207.97464863507943,
+                                                    -88.923955750904
+                                                ],
+                                                [
+                                                    207.97464863507943,
+                                                    -119.72284569530397
+                                                ],
+                                                [
+                                                    88.65926396858502,
+                                                    -119.96535663974808
+                                                ],
+                                                [
+                                                    88.65926396858502,
+                                                    -89.16646669534809
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Stairs 1"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    578.2722081684354,
+                                                    -838.5585751920077
+                                                ],
+                                                [
+                                                    578.5984044046651,
+                                                    -806.9175402777244
+                                                ],
+                                                [
+                                                    697.3338343922852,
+                                                    -807.2437365139541
+                                                ],
+                                                [
+                                                    697.0076381560555,
+                                                    -838.232378955778
+                                                ],
+                                                [
+                                                    578.2722081684354,
+                                                    -838.5585751920077
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Lift"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1064.9569926231857,
+                                                    -657.3565659663952
+                                                ],
+                                                [
+                                                    1096.2718313012392,
+                                                    -657.6827622026249
+                                                ],
+                                                [
+                                                    1095.6194388287797,
+                                                    -776.7443884264748
+                                                ],
+                                                [
+                                                    1065.2831888594153,
+                                                    -776.418192190245
+                                                ],
+                                                [
+                                                    1064.9569926231857,
+                                                    -657.3565659663952
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Stairs 3"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1601.549801221083,
+                                                    -89.69356586761545
+                                                ],
+                                                [
+                                                    1719.9590349724735,
+                                                    -90.3459583400749
+                                                ],
+                                                [
+                                                    1720.2852312087032,
+                                                    -120.02981583697992
+                                                ],
+                                                [
+                                                    1601.549801221083,
+                                                    -120.02981583697992
+                                                ],
+                                                [
+                                                    1601.549801221083,
+                                                    -89.69356586761545
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 205"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1322.3258230084386,
+                                                    -89.69356586761545
+                                                ],
+                                                [
+                                                    1527.1770593607062,
+                                                    -89.36736963138573
+                                                ],
+                                                [
+                                                    1527.503255596936,
+                                                    -120.02981583697992
+                                                ],
+                                                [
+                                                    1322.3258230084386,
+                                                    -120.35601207320966
+                                                ],
+                                                [
+                                                    1322.3258230084386,
+                                                    -89.69356586761545
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 204"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1064.304600150726,
+                                                    -264.6978466048632
+                                                ],
+                                                [
+                                                    1269.1558365029937,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    1269.4820327392233,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    1064.304600150726,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    1064.304600150726,
+                                                    -264.6978466048632
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 203"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    779.8614821584057,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    984.7127185106732,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    984.7127185106732,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    779.535285922176,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    779.8614821584057,
+                                                    -264.3716503686334
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 202"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    506.83523243412543,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    711.6864687863931,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    712.0126650226227,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    506.83523243412543,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    506.83523243412543,
+                                                    -264.3716503686334
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 201"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    263.8190364429799,
+                                                    -89.28582057232829
+                                                ],
+                                                [
+                                                    468.9964690314772,
+                                                    -89.28582057232829
+                                                ],
+                                                [
+                                                    469.32266526770695,
+                                                    -119.94826677792248
+                                                ],
+                                                [
+                                                    263.8190364429799,
+                                                    -119.94826677792248
+                                                ],
+                                                [
+                                                    263.8190364429799,
+                                                    -89.28582057232829
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": null
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    494.18344758734906,
+                                                    -89.37577346507743
+                                                ],
+                                                [
+                                                    1292.8398398873485,
+                                                    -88.95422370267492
+                                                ],
+                                                [
+                                                    1292.5777275170499,
+                                                    -264.04528706217616
+                                                ],
+                                                [
+                                                    493.6592228467519,
+                                                    -263.78317469187755
+                                                ],
+                                                [
+                                                    494.18344758734906,
+                                                    -89.37577346507743
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": null
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1096.8629741839345,
+                                                    -549.2842638258866
+                                                ],
+                                                [
+                                                    1733.0491799626816,
+                                                    -548.9025521024193
+                                                ],
+                                                [
+                                                    1733.5581289273046,
+                                                    -838.6217502140607
+                                                ],
+                                                [
+                                                    1096.8629741839345,
+                                                    -838.1128012494378
+                                                ],
+                                                [
+                                                    1096.8629741839345,
+                                                    -549.2842638258866
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": null
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    77.45581860485403,
+                                                    -839.7231705625171
+                                                ],
+                                                [
+                                                    77.45581860485301,
+                                                    -555.044708976639
+                                                ],
+                                                [
+                                                    497.0879848576214,
+                                                    -551.6876516466168
+                                                ],
+                                                [
+                                                    497.0879848576224,
+                                                    -839.7231705625171
+                                                ],
+                                                [
+                                                    77.45581860485403,
+                                                    -839.7231705625171
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            }
+                        ]
+                    },
+                    "f3": {
+                        "type": "FeatureCollection",
+                        "name": "3F",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+                            }
+                        },
+                        "features": [
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "3rd Floor"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    77.79470153626532,
+                                                    -89.32216368109384
+                                                ],
+                                                [
+                                                    1734.7112016648628,
+                                                    -88.68488810412065
+                                                ],
+                                                [
+                                                    1733.861500895566,
+                                                    -838.7582422007978
+                                                ],
+                                                [
+                                                    76.9450007669686,
+                                                    -839.6079429700944
+                                                ],
+                                                [
+                                                    77.79470153626532,
+                                                    -89.32216368109384
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Stairs 2"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    88.65926396858502,
+                                                    -89.16646669534809
+                                                ],
+                                                [
+                                                    207.97464863507943,
+                                                    -88.923955750904
+                                                ],
+                                                [
+                                                    207.97464863507943,
+                                                    -119.72284569530397
+                                                ],
+                                                [
+                                                    88.65926396858502,
+                                                    -119.96535663974808
+                                                ],
+                                                [
+                                                    88.65926396858502,
+                                                    -89.16646669534809
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Stairs 1"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    578.2722081684354,
+                                                    -838.5585751920077
+                                                ],
+                                                [
+                                                    578.5984044046651,
+                                                    -806.9175402777244
+                                                ],
+                                                [
+                                                    697.3338343922852,
+                                                    -807.2437365139541
+                                                ],
+                                                [
+                                                    697.0076381560555,
+                                                    -838.232378955778
+                                                ],
+                                                [
+                                                    578.2722081684354,
+                                                    -838.5585751920077
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Lift"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1064.9569926231857,
+                                                    -657.3565659663952
+                                                ],
+                                                [
+                                                    1096.2718313012392,
+                                                    -657.6827622026249
+                                                ],
+                                                [
+                                                    1095.6194388287797,
+                                                    -776.7443884264748
+                                                ],
+                                                [
+                                                    1065.2831888594153,
+                                                    -776.418192190245
+                                                ],
+                                                [
+                                                    1064.9569926231857,
+                                                    -657.3565659663952
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Stairs 3"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1601.549801221083,
+                                                    -89.69356586761545
+                                                ],
+                                                [
+                                                    1719.9590349724735,
+                                                    -90.3459583400749
+                                                ],
+                                                [
+                                                    1720.2852312087032,
+                                                    -120.02981583697992
+                                                ],
+                                                [
+                                                    1601.549801221083,
+                                                    -120.02981583697992
+                                                ],
+                                                [
+                                                    1601.549801221083,
+                                                    -89.69356586761545
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 305"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1322.3258230084386,
+                                                    -89.69356586761545
+                                                ],
+                                                [
+                                                    1527.1770593607062,
+                                                    -89.36736963138573
+                                                ],
+                                                [
+                                                    1527.503255596936,
+                                                    -120.02981583697992
+                                                ],
+                                                [
+                                                    1322.3258230084386,
+                                                    -120.35601207320966
+                                                ],
+                                                [
+                                                    1322.3258230084386,
+                                                    -89.69356586761545
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 304"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1064.304600150726,
+                                                    -264.6978466048632
+                                                ],
+                                                [
+                                                    1269.1558365029937,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    1269.4820327392233,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    1064.304600150726,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    1064.304600150726,
+                                                    -264.6978466048632
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 303"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    779.8614821584057,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    984.7127185106732,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    984.7127185106732,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    779.535285922176,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    779.8614821584057,
+                                                    -264.3716503686334
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 302"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    506.83523243412543,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    711.6864687863931,
+                                                    -264.3716503686334
+                                                ],
+                                                [
+                                                    712.0126650226227,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    506.83523243412543,
+                                                    -295.03409657422765
+                                                ],
+                                                [
+                                                    506.83523243412543,
+                                                    -264.3716503686334
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": "Room 301"
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    263.8190364429799,
+                                                    -89.28582057232829
+                                                ],
+                                                [
+                                                    468.9964690314772,
+                                                    -89.28582057232829
+                                                ],
+                                                [
+                                                    469.32266526770695,
+                                                    -119.94826677792248
+                                                ],
+                                                [
+                                                    263.8190364429799,
+                                                    -119.94826677792248
+                                                ],
+                                                [
+                                                    263.8190364429799,
+                                                    -89.28582057232829
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": null
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    494.18344758734906,
+                                                    -89.37577346507743
+                                                ],
+                                                [
+                                                    1292.8398398873485,
+                                                    -88.95422370267492
+                                                ],
+                                                [
+                                                    1292.5777275170499,
+                                                    -264.04528706217616
+                                                ],
+                                                [
+                                                    493.6592228467519,
+                                                    -263.78317469187755
+                                                ],
+                                                [
+                                                    494.18344758734906,
+                                                    -89.37577346507743
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": null
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    1096.8629741839345,
+                                                    -549.2842638258866
+                                                ],
+                                                [
+                                                    1733.0491799626816,
+                                                    -548.9025521024193
+                                                ],
+                                                [
+                                                    1733.5581289273046,
+                                                    -838.6217502140607
+                                                ],
+                                                [
+                                                    1096.8629741839345,
+                                                    -838.1128012494378
+                                                ],
+                                                [
+                                                    1096.8629741839345,
+                                                    -549.2842638258866
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "Feature",
+                                "properties": {
+                                    "Name": null
+                                },
+                                "geometry": {
+                                    "type": "MultiPolygon",
+                                    "coordinates": [
+                                        [
+                                            [
+                                                [
+                                                    77.45581860485403,
+                                                    -839.7231705625171
+                                                ],
+                                                [
+                                                    77.45581860485301,
+                                                    -555.044708976639
+                                                ],
+                                                [
+                                                    497.0879848576214,
+                                                    -551.6876516466168
+                                                ],
+                                                [
+                                                    497.0879848576224,
+                                                    -839.7231705625171
+                                                ],
+                                                [
+                                                    77.45581860485403,
+                                                    -839.7231705625171
+                                                ]
+                                            ]
+                                        ]
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                }
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19700632696339,
+                    12.751818134105193
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "CSE Dept. Block"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19712404402576,
+                    12.751211261448212
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "IT Dept. Block"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.1968928140818,
+                    12.751211261448212
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Central Library"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19636939357237,
+                    12.751108749031463
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "SSN Fountain"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19578921662213,
+                    12.75162541118932
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Old ECE Dept. Block"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19618861379803,
+                    12.750829915047914
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Admin Block"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19543396334464,
+                    12.75164591363415
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Mechanical Dept. Block"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19434508051775,
+                    12.751699219982942
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Rishabs Food Court"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19514807905031,
+                    12.751289170857186
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Metro Cafe"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19514807905031,
+                    12.75101033707233
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Ashwins Store"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19664356056765,
+                    12.753390381391501
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Laundry"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19960060779208,
+                    12.750818067663056
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Nilavans Food Court"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.19987508845831,
+                    12.750899840632702
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "PR Canteen"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    80.1970037118413,
+                    12.749312160170627
+                ]
+            }
+        }
+    ]
+}

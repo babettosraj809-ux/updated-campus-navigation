@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "Map Boundary 4326",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": null }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 80.18527655577914, 12.757253378799859 ], [ 80.20780626514285, 12.757253378799859 ], [ 80.207770701276445, 12.746517849607327 ], [ 80.185294337712349, 12.746500505896268 ], [ 80.18527655577914, 12.757253378799859 ] ] ] ] } }
+]
+}

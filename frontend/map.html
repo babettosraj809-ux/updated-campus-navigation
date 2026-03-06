@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Campus Map</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="icon" type="image/jpg" href="images/favicon_map.jpg">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<button class="back-btn" onclick="goBack()">Back</button>
+
+<div class="map-header">
+<h2 id="routeTitle">Campus Map</h2>
+</div>
+
+<input type="hidden" id="from">
+<input type="hidden" id="to">
+
+<div id="map"></div>
+
+<div id="result" class="route-info"></div>
+
+<!-- FLOOR PLAN MODAL -->
+<div id="floorPlanModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeFloorPlan()">&times;</span>
+        <h3 id="modalTitle">Building Name</h3>
+
+        <div class="floor-nav-container">
+            <button id="prevFloorBtn" onclick="navigateFloor(-1)">&#8592; Prev</button>
+            <span id="currentFloorLabel">Ground Floor</span>
+            <button id="nextFloorBtn" onclick="navigateFloor(1)">Next &#8594;</button>
+        </div>
+
+        <div id="floorMap"></div>
+    </div>
+</div>
+
+<!-- RADIAL MENU -->
+
+<div class="radial-menu" id="radialMenu">
+
+<div class="menu-item" id="distanceBtn">📏</div>
+
+<div class="menu-item" id="timeBtn">⏱</div>
+
+<div class="menu-item" id="markerBtn">📍</div>
+
+<div class="menu-item" id="themeBtn">🌙</div>
+
+<div class="menu-main" id="menuToggle">☰</div>
+
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+

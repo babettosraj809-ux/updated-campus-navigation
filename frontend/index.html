@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Campus Navigator</title>
+
+    <link rel="icon" type="image/jpg" href="images/favicon_map.jpg">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="main-layout">
+
+        <!-- SLIDESHOW -->
+
+        <div class="slideshow">
+
+            <img src="images/campus0.jpg" class="slide active">
+            <img src="images/campus1.jpg" class="slide">
+            <img src="images/campus2.jpg" class="slide">
+            <img src="images/campus3.jpg" class="slide">
+            <img src="images/campus4.jpg" class="slide">
+            <img src="images/campus5.jpg" class="slide">
+
+        </div>
+
+        <!-- RIGHT PANEL -->
+
+        <div class="container">
+
+            <h2>Campus Navigator</h2>
+
+            <div class="input-wrapper">
+
+                <input type="text" id="from" placeholder="Start Location" autocomplete="off">
+                <ul class="suggestions-list" id="from-suggestions"></ul>
+
+                <button id="locationBtn">📍</button>
+
+            </div>
+
+            <div class="input-wrapper">
+
+                <input type="text" id="to" placeholder="Destination" autocomplete="off">
+                <ul class="suggestions-list" id="to-suggestions"></ul>
+
+
+            </div>
+
+
+
+            <div class="button-group">
+
+                <button id="navigateBtn">Find Route</button>
+
+                <button onclick="openMap()">Show Map</button>
+
+            </div>
+
+            <div id="result"></div>
+
+        </div>
+
+    </div>
+
+    <a href="https://www.ssn.edu.in/" target="_blank">
+        <img src="images/corner.png" class="corner-image" id="cornerImage">
+    </a>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
